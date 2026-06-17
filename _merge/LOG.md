@@ -66,6 +66,8 @@
 ---
 
 <!-- POST-COMMIT HOOK APPENDS BELOW THIS LINE -->
+[HOOK] 2026-06-16 23:44 UTC · 600b98e · Burnmydays · ui(hero): vertically center the logo on the title row (add top:50% + min-height)
+[HOOK] 2026-06-16 23:42 UTC · e149a65 · Burnmydays · up
 [HOOK] 2026-06-16 23:37 UTC · 5142b32 · Burnmydays · ui(hero): logo inline + absolutely page-centered on the title row (above the divider)
 [HOOK] 2026-06-16 23:25 UTC · 040c71a · Burnmydays · ui(hero): move § logo above the divider line, centered + larger (82px)
 [HOOK] 2026-06-16 22:31 UTC · a037512 · Burnmydays · ui: hero recompose (centered logo+Identifying, bigger Ranking) + filter centered + board ratio column
