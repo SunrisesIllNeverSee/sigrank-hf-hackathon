@@ -77,6 +77,9 @@ def compute(i, o, cw, cr, cost_usd=None, prices=None):
 # MO§ES is verified ccusage data (not tokscale) and reproduces its real cost ($0.527).
 SEED = {
     "MO§ES (ccusage)":          (1_251_211, 11_296_121, 128_196_310, 2_555_179_769),
+    # MO§ES via tokscale reader — same operator, different reader; input puffed ~49x.
+    # Reader-robustness proof: still ranks #1 of the field at Υ 16.24 (see CANON_QUICKREF §2).
+    "MO§ES (tokscale)":         (61_349_259, 17_117_729, 161_665_905, 3_570_556_236),
     # ---- wild corpus (tokscale.ai) — (input, output, cache_create, cache_read) ----
     "vincentkoc":               (10_000, 500, 6_530, 295_500),
     "ben (@cexll)":             (10_000, 9_500, 30, 5_500),
