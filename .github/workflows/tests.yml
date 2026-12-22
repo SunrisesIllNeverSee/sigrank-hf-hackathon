@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   python:
-    uses: SunrisesIllNeverSee/.github/.github/workflows/python-check.yml@ci/python-check
+    uses: SunrisesIllNeverSee/.github/.github/workflows/python-check.yml@main
     with:
       install: pytest
       run: python -m pytest -q test_metrics.py && python -m compileall -q *.py
